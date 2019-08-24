@@ -15,3 +15,14 @@
 *the gear train which transmits the power 
 *the winding stem (in mainuly wound watches) or oscillating wait(in self winning watches)
 *the dial train which activates the hands 
+
+**purposes**
+
+Clocks are in homes, offices and many other places; smaller ones (watches) are carried on the wrist or in a pocket; larger ones are in public places, e.g. a railway station or church. A small clock is often shown in a corner of computer displays, mobile phones and many MP3 players.
+
+The primary purpose of a clock is to display the time. Clocks may also have the facility to make a loud alert signal at a specified time, typically to waken a sleeper at a preset time; they are referred to as alarm clocks. The alarm may start at a low volume and become louder, or have the facility to be switched off for a few minutes then resume. Alarm clocks with visible indicators are sometimes used to indicate to children too young to read the time that the time for sleep has finished; they are sometimes called training clocks.
+
+A clock mechanism may be used to control a device according to time, e.g. a central heating system, a VCR, or a time bomb (see: digital counter). Such mechanisms are usually called timers. Clock mechanisms are also used to drive devices such as solar trackers and astronomical telescopes, which have to turn at accurately controlled speeds to counteract the rotation of the Earth.
+ 
+links;
+  (https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Robbins_NC_Clock.jpg/800px-Robbins_NC_Clock.jpg)
