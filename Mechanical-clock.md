@@ -4,9 +4,12 @@
 
 ![clock](https://www.gajgallery.com/image/cache//Jewellery/CLOCK%20SHOWPIECE%20GOLD%20001-800x800.png)
    
+**INVENTOR**
+  Fist mechanical watches used water as their power source. Even though Greek and roman engineers tried to perfect this type of clocks even in 1st millennia BC (Pluto famously created first water based alarm clock), it was Chinese polymath (person whose expertise spanned significant number of various subject areas) Su Sung who devised first mechanized water clock that worked on the principle of escapement. Even though this exact water clock never found popularity outside of china, its mechanical engineering proved to be basis for modern European and Islamic clocks that were created during following centuries.
+
    In the early to mid-14th century, large mechanical clocks began to appear in the towers of several Italian cities. There is no record of any working models preceding these public clocks that were weight-driven and regulated by verge-and-foliot escapements. Verge-and-foliot mechanisms reigned for more than 300 years with variations in the shape of the foliot, but all had the same basic problem: The period of oscillation depended heavily on the amount of driving force and the amount of friction in the drive so the rate was difficult to regulate.
 
-**MAIN PARTS AND REQUIREMENT** 
+**MAIN PARTS** 
 
 *The main spring which provides power
 *the balance wheel and hair sprig which oscillate there by marking the division of time 
