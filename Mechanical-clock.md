@@ -22,7 +22,9 @@
 *the gear train which transmits the power 
 *the winding stem (in mainuly wound watches) or oscillating wait(in self winning watches)
 *the dial train which activates the hands 
-
+  
+  ![parts](https://www.clockworks.com/pics/pics-clock-parts/cp14.jpg)
+   
 **DAILY USAGE**
 
 Clocks are in homes, offices and many other places; smaller ones (watches) are carried on the wrist or in a pocket; larger ones are in public places, e.g. a railway station or church. A small clock is often shown in a corner of computer displays, mobile phones and many MP3 players.
