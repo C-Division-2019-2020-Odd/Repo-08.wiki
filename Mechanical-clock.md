@@ -41,7 +41,7 @@ A clock mechanism may be used to control a device according to time, e.g. a cent
 
   ![photo](http://www.historyofwatch.com/images/historyofwatch/watch-10-small.jpg)
    
-   Since using gigantic grand fther clocks or pendulum was ristricted only in our house or certain places only the size were reduced to small and compact which would fit in smaller place soon a person called peter henlein invented worlds first watchit has,we now were it in our wrist and it has been convinent enough that we still use it today and new trend are also being broadly classified by brands like titan,cascio,fossil...etcand also we use chromatography technique
+   Since using gigantic grand father clocks or pendulum was restricted only in our house or certain places only the size were reduced to small and compact which would fit in smaller place soon a person called Peter Henlein invented worlds first hand watch ,we now wear it in our wrist and it has been convenient enough that we still use it today and new trend are also being broadly classified by brands like titan, casio, fossil etc. chromatography technique is also a trend used in wrist hand watches as well.
    
   
  
