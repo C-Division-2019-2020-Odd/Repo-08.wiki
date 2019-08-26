@@ -45,5 +45,14 @@ A clock mechanism may be used to control a device according to time, e.g. a cent
    
   
  
-links;
+  **links**
+
+  [introduction](https://en.wikipedia.org/wiki/Clock)
+
+  [history](http://www.historyofwatch.com/)
+  
+  [history of  time keeping  device](https://en.wikipedia.org/wiki/History_of_timekeeping_devices)
+
+   [parts](https://www.eda.admin.ch/aboutswitzerland/en/home/dossiers/einleitung---schweizer-uhren/bauteile-einer-uhr.html)
+
   (https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Robbins_NC_Clock.jpg/800px-Robbins_NC_Clock.jpg)
