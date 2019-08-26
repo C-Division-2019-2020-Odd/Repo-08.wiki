@@ -8,7 +8,8 @@
 
   Fist mechanical watches used water as their power source. Even though Greek and roman engineers tried to perfect this type of clocks even in 1st millennia BC (Pluto famously created first water based alarm clock), it was Chinese polymath (person whose expertise spanned significant number of various subject areas) Su Sung who devised first mechanized water clock that worked on the principle of escapement. Even though this exact water clock never found popularity outside of china, its mechanical engineering proved to be basis for modern European and Islamic clocks that were created during following centuries.
 
-![HUUY](https://static.spacecrafted.com/cc180d0673504ac0a17aad565f4e1a26/i/a37b7dcb7b694574b0c53cebc216194f/1/4SoifmQp45JMgBnHgiPBA/Hugyens%20sc.jpeg)
+![HUYGEN](https://static.spacecrafted.com/cc180d0673504ac0a17aad565f4e1a26/i/a37b7dcb7b694574b0c53cebc216194f/1/4SoifmQp45JMgBnHgiPBA/Hugyens%20sc.jpeg)
+Christian Huygen invented the Pendulum.
 
   **HISTORY**
 
