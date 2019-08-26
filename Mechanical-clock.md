@@ -1,15 +1,16 @@
 # **MECHANICAL CLOCK**
    **INTRODUCTION**
 
- A mechanical Clock is an instrument that uses a clockwork mechanism to measure the passage of time, as opposed to quartz watches which function electronically via a small battery. A mechanical watch is driven by a mainspring which must be hand-wound periodically. Its force is transmitted through a series of gears to power the balance wheel, a weighted wheel which oscillates back and forth at a constant rate.   A device called an escapement releases the watch's wheels to move forward a small amount with each swing of the balance wheel, moving the watch's hands forward at a constant rate. The escapement is what makes the 'ticking' sound which is heard in an operating mechanical watch. Mechanical watches evolved in Europe in the 17th century from spring powered clocks, which appeared in the 15th century.
+ A mechanical Clock is an instrument that uses a clockwork mechanism to measure the passage of time, watches which . A mechanical clock is driven by a mainspring which must be hand-wound periodically. Its force is transmitted through a series of gears to power the balance wheel, a weighted wheel which oscillates back and forth at a constant rate.   A device called an escapement releases  wheels to move forward a small amount with each swing of the balance wheel, moving its hands forward at a constant rate. The escapement is what makes the 'ticking' sound which is heard in an operating mechanical clock. Mechanical clocks evolved in Europe in the 17th century from spring powered clocks, which appeared in the 15th century.
 
 ![clock](https://www.gajgallery.com/image/cache//Jewellery/CLOCK%20SHOWPIECE%20GOLD%20001-800x800.png)
-   
+   An example for mechanical clock
+
 **INVENTOR**
 
   Fist mechanical watches used water as their power source. Even though Greek and roman engineers tried to perfect this type of clocks even in 1st millennia BC (Pluto famously created first water based alarm clock), it was Chinese polymath (person whose expertise spanned significant number of various subject areas) Su Sung who devised first mechanized water clock that worked on the principle of escapement. Even though this exact water clock never found popularity outside of china, its mechanical engineering proved to be basis for modern European and Islamic clocks that were created during following centuries.
 
-![HUYGEN](https://static.spacecrafted.com/cc180d0673504ac0a17aad565f4e1a26/i/a37b7dcb7b694574b0c53cebc216194f/1/4SoifmQp45JMgBnHgiPBA/Hugyens%20sc.jpeg)
+![Sir Huygen](https://static.spacecrafted.com/cc180d0673504ac0a17aad565f4e1a26/i/a37b7dcb7b694574b0c53cebc216194f/1/4SoifmQp45JMgBnHgiPBA/Hugyens%20sc.jpeg)
 Christian Huygen invented the Pendulum.
 
   **HISTORY**
