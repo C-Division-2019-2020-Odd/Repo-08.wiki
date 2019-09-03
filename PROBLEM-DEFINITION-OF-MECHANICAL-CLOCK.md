@@ -23,16 +23,16 @@
 |Sl no.|Objectives|
 |---|---|
 |1|Portability|
-|2|Design|
+|2|Cubical Design|
 |3|Display|
 |4|Weight|
 # 1.2 Prioritize the identified design objectives.
-|Objectives|Portability|Display|Budget|Design|Result|
+|Objectives|Portability|Cubical Design|Display|Weight|Result|
 |---|---|---|---|---|--|
-|Portability|-|1|0|1|2|
-|Display|0|-|0|0|0|
-|Budget|1|1|-|1|3|
-|Design|0|1|0|-|1|
+|Portability|-|1|1|0|2|
+|Cubical design|0|-|1|0|1|
+|Display|0|0|-|0|0|
+|Weight|1|1|1|-|3|
  
 # Rank of objectives in order of decreasing value of importance .
 |Sl no|Objectives|
