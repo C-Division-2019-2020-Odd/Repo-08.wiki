@@ -24,8 +24,8 @@
 |---|---|
 |1|Portability|
 |2|Design|
-|3|Budget|
-|4|Display|
+|3|Display|
+|4|Weight|
 # 1.2 Prioritize the identified design objectives.
 |Objectives|Portability|Display|Budget|Design|Result|
 |---|---|---|---|---|--|
