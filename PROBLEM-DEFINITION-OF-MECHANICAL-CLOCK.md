@@ -14,3 +14,9 @@
 |8|Do you want a modern designed or vintage designed clock?|I want a vintage designed clock.|Objective|
 |9|Do You have any specific design?|Yes, I would like a house shaped clock.|Objective|
 
+# OBSERVATIONS FROM BASIC SURVEY.
+|Observation and from Lit.Survey|Requirements|
+|---|---|---|
+|1. 
+
+
