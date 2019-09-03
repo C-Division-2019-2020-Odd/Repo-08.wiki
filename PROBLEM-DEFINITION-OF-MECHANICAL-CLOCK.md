@@ -8,7 +8,7 @@
 |2|What should be the size of the clock?|1.5ft x 1.5ft x 1.5ft.|Constraint|
 |3|What is the budget you want to invest on the clock?|within 3500|Constraint|
 |4|Do you want it to be portable?|Yes i would like a portable clock.|Objective|
-|5|Do you need a winding clock or a battery backed clock|I want a battery backed clocked.|Objective|
+|5|Do you need a winding clock or a battery backed clock|I want a battery backed clock.|Objective|
 |6|Do you want a digital display or analog display?|I want an analog display.|Objective|
 |7|Do you want a built an alarm?|No|Constraint|
 |8|Do you need a pendulum?|No|Constraint|
