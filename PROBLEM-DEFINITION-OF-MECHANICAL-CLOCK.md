@@ -14,7 +14,7 @@
 |8|Do you need a pendulum?|No||
 |9|What is the deadline within which you want the clock?|I want it within 2 month.|Constraint|
 |10|Do you want a modern designed or vintage designed clock?|I want a vintage designed clock.|Objective|
-|11|Do You have any specific design?|Yes, I would like a cubical design.|function|
+|11|Do You have any specific design?|Yes, I would like a cubical design.|Objective|
 |12|What should be the weight of the clock?|As light as possible.|Objective|
 |13|Would you like the clock to display date?|no|
 |14|Do you want glow in the dark hands?|yes|Function|
