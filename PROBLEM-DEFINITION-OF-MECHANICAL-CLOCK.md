@@ -6,7 +6,7 @@
 |----|------------|-------|----|
 |1|Should the clock be table mounted or wall mounted?|It should be table mounted.|Objective|
 |2|What should be the size of the clock?|1ft x 1ft x 1ft.|Constraint|
-|3|What is the budget you want to invest on the clock?|It should not cross 2000|Constraint|
+|3|What is the budget you want to invest on the clock?|As less as possible|Objective|
 |4|Do you want it to be portable?|Yes i would like a portable clock.|Objective|
 |5|Do you need a winding clock or a battery backed clock|I want a battery backed clocked.|Objective|
 |6|Do you want a digital display or analog display?|I want an analog display.|Objective|
@@ -20,16 +20,38 @@
 |Sl no.|Objectives|
 |---|---|
 |1|Portability|
-|2|Budget|
-|3|Durable|
-|4|Easy to use|
+|2|Design|
+|3|Budget|
+|4|Display|
 # 1.2 Prioritize the identified design objectives.
-|Objectives|Portability|Budget|Durable|Easy to use|Result|
+|Objectives|Portability|Display|Budget|Design|Result|
 |---|---|---|---|---|--|
 |Portability|-|1|0|1|2|
-|Budget|0|-|0|0|0|
-|Durable|1|1|-|1|3|
-|Easy to use|0|1|0|-|1|
+|Display|0|-|0|0|0|
+|Budget|1|1|-|1|3|
+|Design|0|1|0|-|1|
  
+# Rank of objectives in order of decreasing value of importance .
+|Sl no|Objectives|
+|--|--|
+|1|Budget|
+|2|Portability|
+|3|Design|
+|4|Display|
+
+# **Problem definition version 1.1**
+Design a mechanical clock with a low budget which should be portable. It should be the design of a house and have a decent display.
+
+## Constraints
+|Sl no.|Constraints|
+|---|--|
+|1|Size|
+|2|Time|
+# **Problem definition version 1.2**
+Design a mechanical clock with a low budget which should be portable. It should be the design of a house and have a decent display.
+
+
+
+
 
 
