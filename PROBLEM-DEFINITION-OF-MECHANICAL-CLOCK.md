@@ -12,7 +12,7 @@
 |6|Do you want a digital display or analog display?|I want an analog display.|Objective|
 |7|Do you want a built an alarm?|No|Constraint|
 |8|Do you need a pendulum?|No|Constraint|
-|9|What is the deadline within which you want the clock?|I want it within 2 month.|Constraint|
+|9|What is the deadline within which you want the clock?|I want it within 2 months.|Constraint|
 |10|Do you want a modern designed or vintage designed clock?|I want a vintage designed clock.|Objective|
 |11|Do You have any specific design?|Yes, I would like a cubical design.|Objective|
 |12|What should be the weight of the clock?|As light as possible.|Objective|
