@@ -37,9 +37,9 @@
 # Rank of objectives in order of decreasing value of importance .
 |Sl no|Objectives|
 |--|--|
-|1|Budget|
+|1|Weight|
 |2|Portability|
-|3|Design|
+|3|Cubical Design|
 |4|Display|
 
 # **Problem definition version 1.1**
