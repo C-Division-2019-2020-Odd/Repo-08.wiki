@@ -17,7 +17,7 @@
 |11|Do You have any specific design?|Yes, I would like a cubical design.|Objective|
 |12|What should be the weight of the clock?|As light as possible.|Objective|
 |13|Would you like the clock to display date?|no|constraint|
-|14|Do you want glow in the dark hands?|yes|Function|
+|14|Would you prefer the clock to have glow in the dark hands?|yes|Function|
 |15|Do you want two hands or three?|Two|Constraint|
 # 1.1 Identify client's objectives.
 |Sl no.|Objectives|
