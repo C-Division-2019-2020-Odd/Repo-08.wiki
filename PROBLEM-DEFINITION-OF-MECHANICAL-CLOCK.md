@@ -50,17 +50,19 @@ Design a mechanical clock as light as possible which should be easily portable. 
 |---|--|
 |1|Size|
 |2|Time|
+|3|Budget|
+|4|clock should have two hands|
+
 # **Problem definition version 1.2**
-Design a mechanical clock with a low budget which should be portable. It should be the design of a house and have a decent display. The clock should not exceed a size of 1ft x 1ft x 1ft and should be built within a time period of one month.
+Design a mechanical clock as light as possible which should be easily portable. It should also have a cubical design with a decent display. The size of the clock should be of 1.5ft x 1.5ft x 1.5ft. The clock should be designed within two months and within a budget of Rs 3500. Also the clock should contain only two hands.
 
 ## Functions
 |Sl.no|Functions|
 |---|---|
-|1.|Alarm|
-|2.|Pendulum|
+|1.|Glow in the dark hands|
  
 # **Problem Definition version 1.3**
-Design a mechanical clock with a low budget which should be portable. It should be the design of a house and have a decent display. The clock should not exceed a size of 1ft x 1ft x 1ft and should be built within a time period of one month.It should consist an alarm function along with a small pendulum.
+Design a mechanical clock as light as possible which should be easily portable. It should also have a cubical design with a decent display. The size of the clock should be of 1.5ft x 1.5ft x 1.5ft. The clock should be designed within two months and within a budget of Rs 3500. Also the clock should contain only two hands.The clock should be visible in the dark hence should have glow in the dark hands.
 
 
 
