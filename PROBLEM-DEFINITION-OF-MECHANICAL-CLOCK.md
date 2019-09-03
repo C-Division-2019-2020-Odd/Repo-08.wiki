@@ -43,7 +43,7 @@
 |4|Display|
 
 # **Problem definition version 1.1**
-Design a mechanical clock with a low budget which should be portable. It should be the design of a house and have a decent display.
+Design a mechanical clock as light as possible which should be easily portable. It should also have a cubical design with a decent display. 
 
 ## Constraints
 |Sl no.|Constraints|
