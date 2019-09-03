@@ -1,6 +1,6 @@
-**PROBLEM DEFINITION OF MECHANICAL CLOCK**
-Designer: Team 8
-Client: Mr.Sandeep
+### **PROBLEM DEFINITION OF MECHANICAL CLOCK**
+### Designer: Team 8
+### Client: Mr.Sandeep
 
  |S no.|QUESTIONS|ANSWERS|TYPE|
 |----|------------|-------|----|
