@@ -9,4 +9,4 @@
 |5|Do you want a digital display or analog display?|I want an analog display.|
 |6|What is the deadline within which you want the clock?|I want it within 1 month.|
 |7|Do you want a modern designed or vintage designed clock?|I want a vintage designed clock.|
-|8|
+|8|Do You have any specific design?|Yes, I would like a house shaped clock.|
