@@ -48,8 +48,16 @@ Design a mechanical clock with a low budget which should be portable. It should 
 |1|Size|
 |2|Time|
 # **Problem definition version 1.2**
-Design a mechanical clock with a low budget which should be portable. It should be the design of a house and have a decent display.
+Design a mechanical clock with a low budget which should be portable. It should be the design of a house and have a decent display. The clock should not exceed a size of 1ft x 1ft x 1ft and should be built within a time period of one month.
 
+## Functions
+|Sl.no|Functions|
+|---|---|
+|1.|Alarm|
+|2.|Pendulum|
+ 
+# **Problem Definition version 1.3**
+Design a mechanical clock with a low budget which should be portable. It should be the design of a house and have a decent display. The clock should not exceed a size of 1ft x 1ft x 1ft and should be built within a time period of one month.It should consist an alarm function along with a small pendulum.
 
 
 
