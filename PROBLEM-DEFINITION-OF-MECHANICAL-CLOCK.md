@@ -10,8 +10,8 @@
 |4|Do you want it to be portable?|Yes i would like a portable clock.|Objective|
 |5|Do you need a winding clock or a battery backed clock|I want a battery backed clocked.|Objective|
 |6|Do you want a digital display or analog display?|I want an analog display.|Objective|
-|7|Do you want a built an alarm?|No||
-|8|Do you need a pendulum?|No||
+|7|Do you want a built an alarm?|No|Constraint|
+|8|Do you need a pendulum?|No|Constraint|
 |9|What is the deadline within which you want the clock?|I want it within 2 month.|Constraint|
 |10|Do you want a modern designed or vintage designed clock?|I want a vintage designed clock.|Objective|
 |11|Do You have any specific design?|Yes, I would like a cubical design.|Objective|
