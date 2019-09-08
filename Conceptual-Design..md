@@ -5,4 +5,5 @@ Design a mechanical clock as light as possible which should be easily portable. 
 1. Electrical Energy
 2. 
 * **Outputs**
-1. 
+1. Display Time
+2. 
