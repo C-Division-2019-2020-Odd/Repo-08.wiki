@@ -3,8 +3,9 @@ Design a mechanical clock as light as possible which should be easily portable. 
 ## **BLACK BOX**
 * **Inputs**
 1. Electrical Energy
-2. Frame
+2. Programs
 * **Outputs**
 1. Mechanical energy
-2. Display time
-3. Tune after every hour
+2. Time
+3. Sound
+
