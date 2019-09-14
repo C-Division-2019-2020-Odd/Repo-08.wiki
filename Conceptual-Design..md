@@ -9,6 +9,7 @@ Design a mechanical clock as light as possible which should be easily portable. 
 2. Time
 3. Sound
 
+![black box](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/black3.png)
 
 
 
