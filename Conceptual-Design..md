@@ -38,3 +38,5 @@ Design a mechanical clock as light as possible which should be easily portable. 
 |4|Portability| folding handle | Hard Grip Material | Top bar handle|
 |5|Frame placement|Through magnet | screw and bolt | Super glue frame attachment|
 |6| Weight factor of clock| less weighted outer frame |Less weighted inner components|-------|
+|7| Decent display| Using Glass as display | Using fiber | ------|
+|8| Indication of number of hours through rings as per the time| set through program | set mechanically |------|
