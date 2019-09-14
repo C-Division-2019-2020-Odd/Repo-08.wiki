@@ -22,3 +22,6 @@ Design a mechanical clock as light as possible which should be easily portable. 
 8. Indicate the presence of completion of the hours with the number of rings indicating the hour.
 9. The clock should generate sound after the completion of every hour only during day time i.e PM (And not during the night time. 
 
+ ### Functional Tree 
+
+
