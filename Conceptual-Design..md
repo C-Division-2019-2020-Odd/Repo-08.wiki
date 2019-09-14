@@ -32,5 +32,9 @@ Design a mechanical clock as light as possible which should be easily portable. 
 
 |S.NO |FUNCTIONS|MEAN 1| MEAN 2| MEAN 3|
 |----|---------------|-------|------|-------|
-|1|Rotation of Hands.| Glowing paint application.|Glow in dark sticker|
-
+|1|Glow in dark hands.| Glowing paint application.|Glow in dark sticker|--------|
+|2|Generate sound| Bell | Buzzer |-------|
+|3|Rotation of hands.| Gears | DC motor|Stepper motor|
+|4|Portability| folding handle | Hard Grip Material | Top bar handle|
+|5|Frame placement|Through magnet | screw and bolt | Super glue frame attachment|
+|6| Weight factor of clock| less weighted outer frame |Less weighted inner components|-------|
