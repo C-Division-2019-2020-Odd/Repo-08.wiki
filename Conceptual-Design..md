@@ -27,6 +27,7 @@ Design a mechanical clock as light as possible which should be easily portable. 
  ### Functional Tree 
 ![Functional tree](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/funtree.png)
 
+ ### Glass Box Representation
 ![GLASS BOX](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Untitled.jpg)
 
 
