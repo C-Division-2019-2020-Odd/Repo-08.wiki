@@ -15,12 +15,11 @@ Design a mechanical clock as light as possible which should be easily portable. 
 1. Provide a provision for switch connection.
 2. Proper frame design to contain the components and parts of the clock.
 3. The frame should be removable so that it can be easily repaired.
-4. The clock should display the time accurately,(Even though the second's hand is not present)
-5. A ticking sound by the clock even though the second's hand is absent.
-6. The clock should be portable and the weight of its components should be as less as possible.
-7. the hands of the clock should glow in the dark.
-8. Indicate the presence of completion of the hours with the number of rings indicating the hour.
-9. The clock should generate sound after the completion of every hour only during day time i.e PM (And not during the night time. 
+4. A ticking sound by the clock even though the second's hand is absent.
+5. The clock should be portable and the weight of its components should be as less as possible.
+6. the hands of the clock should glow in the dark.
+7. Indicate the presence of completion of the hours with the number of rings indicating the hour.
+8. The clock should generate sound after the completion of every hour only during day time i.e PM (And not during the night time. 
 
  ### Functional Tree 
 ![Functional tree](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/funtree.png)
