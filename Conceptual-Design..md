@@ -11,5 +11,7 @@ Design a mechanical clock as light as possible which should be easily portable. 
 
 ![BLACK BOX](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Untitled.jpg)
 
-  ##List of functions
+### List Of functions**
+
+ 
 
