@@ -23,5 +23,5 @@ Design a mechanical clock as light as possible which should be easily portable. 
 9. The clock should generate sound after the completion of every hour only during day time i.e PM (And not during the night time. 
 
  ### Functional Tree 
-
+![Functional tree](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/funtree.png)
 
