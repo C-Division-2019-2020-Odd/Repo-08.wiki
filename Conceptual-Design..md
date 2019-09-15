@@ -28,7 +28,7 @@ Design a mechanical clock as light as possible which should be easily portable. 
  ### Glass Box Representation
 ![GLASS BOX](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Untitled.jpg)
 
-### MORPHOLOGICAL CHART
+### MORPHOLOGICAL CHART.
 |S.NO |FUNCTIONS|MEAN 1| MEAN 2| MEAN 3|
 |----|---------------|-------|------|-------|
 |1|Glow in dark hands.| Glowing paint application.|Glow in dark sticker|--------|
