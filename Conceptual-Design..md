@@ -4,9 +4,6 @@ Design a mechanical clock as light as possible which should be easily portable. 
 
 ![BLACK BOX](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/BLACK4.png)
 
-
-
-
 ### List Of functions
 1. Provide a provision for switch connection.
 2. Proper frame design to contain the components and parts of the clock.
