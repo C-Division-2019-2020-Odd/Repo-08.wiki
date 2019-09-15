@@ -27,6 +27,15 @@ Design a mechanical clock as light as possible which should be easily portable. 
  ### Functional Tree 
 ![Functional tree](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/funtree.png)
 
+ ### User action and Machine behavior
+|S.NO| USER INTERACTION| MACHINE BEHAVIOR|
+|---|---------|---------------|
+|1| Set the time| Convert the electrical energy|
+|2| -------| display time as output|
+|3|-----| generate seconds ticking sound even if the second's hand is absent|
+|4|-----| generate sound after every hour corresponding to the number of hours (only during day time)|
+
+
  ### Glass Box Representation
 ![GLASS BOX](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Untitled.jpg)
 
