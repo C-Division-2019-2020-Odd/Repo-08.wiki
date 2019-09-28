@@ -34,8 +34,8 @@ The chosen design is 1
 |  |Cubic| +| compared to the design 3 it is more cubical in shape |
 | 2. | Portability | -| because it consists of more parts|
 |  | Weight| -| more parts implies the clock becomes heavier|
-|  |Display| ++| the display is more unique and easier to understand|
-|  | Cubic| ++ | the clock retains the cubic shape better |
+|  |Display| ++| the display is unique and easier to understand|
+|  | Cubic| ++ | the clock retains the cubic shape much better |
 |3.| Portability | 0|
 |  | Weight |0|
 |  | display|0|
