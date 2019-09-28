@@ -23,5 +23,22 @@
 |total + score| 26| 22| |
 |total - score| 0| -15|  |
 |TOTAL| 26 | 7| |
+The chosen design is 1
+
+# JUSTIFICATION FOR PUGH CHART
+|Design idea number| objectives | given score | justification|
+|-----|------|-------|---------|
+| 1.| Portability| +| It is easily portable due to less weight |
+|  | weight| +| Since it has lesser parts compared to the two| 
+|  | Display| +| It is easier to view or look at compared to the datum | 
+|  |Cubic| +| compared to the design 3 it is more cubical in shape |
+| 2. | Portability | -| because it consists of more parts|
+|  | Weight| -| more parts implies the clock becomes heavier|
+|  |Display| ++| the display is more unique and easier to understand|
+|  | Cubic| ++ | the clock retains the cubic shape better |
+|3.| Portability | 0|
+|  | Weight |0|
+|  | display|0|
+|  | Cubic|0|
 
 
