@@ -11,6 +11,17 @@
 |portability| 8|
 |weight|7|
 |display|6|
-|cubical shape|5|
+|cubic shape|5|
+
+# PUGH CHART
+|Objectives| Design 1| Design 2| Design 3|
+|-----|-----|----|-----|
+|portability| +|-| Datum|
+|weight| +|-| Datum|
+|display| +|++|Datum|
+|cubic shape|+|++| Datum|
+|total + score| 26| 22| |
+|total - score| 0| -15|  |
+|TOTAL| 26 | 7| |
 
 
