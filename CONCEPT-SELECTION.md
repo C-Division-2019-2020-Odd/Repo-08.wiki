@@ -23,7 +23,8 @@
 |total + score| 26| 22| |
 |total - score| 0| -15|  |
 |TOTAL| 26 | 7| |
-The chosen design is 1
+
+The chosen design is concept 1
 
 # JUSTIFICATION FOR PUGH CHART
 |Design idea number| objectives | given score | justification|
