@@ -1,3 +1,5 @@
+## FORMULAE USED
+
 ## Torque calculation 
 
   T = F * r = F * D/2
