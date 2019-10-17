@@ -1,4 +1,4 @@
-## FORMULAE USED
+## FORMULAE USED :
 
 ## Torque calculation 
 
@@ -29,5 +29,15 @@ T(load) = ( m D ) / 2
 ## Total Torque with FOS :
 T(total) = T(load) * FOS
 
-In our case FOS = 1.5`
+In our case FOS = 1.5 
 
+## MOTOR SIZING ; 
+|SI| Number 0f motors used | placement of motors | type of motor used |
+|---|---|-----|-----|
+|1 | 2 | minute and hour shaft | Stepper motor |
+
+## Selected motor with their rpm, voltage requirment , current consumption :
+| Selected motor | Rpm | Current consumed | Voltage required |
+|----|------|-----|-----|
+| 1 | Stepper motor |   |   |   |
+| 2 | Stepper motor |    |    |      |
