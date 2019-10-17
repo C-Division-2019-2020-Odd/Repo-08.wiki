@@ -1,0 +1,17 @@
+## Bill Of Materials :  
+|SI | Part name | Material of the part | Description | Quantity | Fabrication process |
+|----|---------|---------|------------|-------|--------|
+|1   | stepper motor | -- |        |   2  |  -- |
+|2 | Minute shaft | Nylon rod | 14 cm | 2 | Lathe machine |
+|3| Minute needle | Acrylic sheet/foam | 12 cm | 1 |Lathe machine | 
+|4 | Hour Shaft |  Nylon rod | 14 cm | 1 | Lathe machine |
+|5 | Hour needle | Acrylic sheet/foam | 4.2 cm | 1 | Lathe machine |
+|6|  Minute dial| Foam  |  R= 15 cm | 1 | Cutting
+|7| Hour dial | Foam  | R = 6 cm | 1 |Cutting |
+|8| Base of clock | Acrylic sheet | 25 cm * 35 cm | 1 | Laser cutting |
+|9| Body of clock | Foam | 25 cm * 35 cm | 2 | cutting
+|10| Front frame only | foam  | 35 cm * 35 cm | 1 | cutting | 
+|11| knob (time setting )| Acrylic sheet | R = 1.5 cm | 2 | 
+|12|
+|13|
+|14|
