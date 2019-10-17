@@ -32,7 +32,7 @@ T(total) = T(load) * FOS
 In our case FOS = 1.5 
 
 ## MOTOR SIZING ; 
-|SI| Number 0f motors used | placement of motors | type of motor used |
+|SI| Number 0f motors used| placement of motors | type of motor used |
 |---|---|-----|-----|
 |1 | 2 | minute and hour shaft | Stepper motor |
 
