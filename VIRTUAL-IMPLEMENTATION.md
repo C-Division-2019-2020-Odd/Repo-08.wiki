@@ -15,3 +15,6 @@
 |12| Rubber for knob |  --- | 3-4 cm | 1 |  --  |
 |13| Micro controller | Arduino mega | AT2560 | 1 | ---| 
 |14| tweeter |  -- | -- |  --  |
+|15|wall adapter| ---| ----|----|
+|16|usb cable A to B | --- |-- | --- |
+|17| Jumper wire pack | --- | -- | --- |
