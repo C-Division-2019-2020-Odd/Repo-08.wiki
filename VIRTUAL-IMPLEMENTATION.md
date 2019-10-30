@@ -14,4 +14,4 @@
 |11| knob (time setting )| Acrylic sheet | R = 1.5 cm | 2 | --  |
 |12| Rubber for knob |  --- | 3-4 cm | 1 |  --  |
 |13| Micro controller | Arduino mega | AT2560 | 1 | ---| 
-|14|
+|14| tweeter |  -- | -- |  --  |
