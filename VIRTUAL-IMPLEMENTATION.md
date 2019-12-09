@@ -17,6 +17,11 @@
 ## Final Combined Flow Chart For the Prototype:
 ![finalflowchart](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subfinalscreenshot.png) 
 
+## FLOW CHARTS:
+## Flow Chart for subsystem number 2:
+![flow2chart](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/flow2shot%20(8).png)
+
+
 ## Bill Of Materials :  
 |SI | Part name | Material of the part | Description | Quantity | Fabrication process |
 |----|---------|---------|------------|-------|--------|
