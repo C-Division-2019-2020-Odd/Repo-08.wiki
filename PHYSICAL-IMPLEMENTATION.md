@@ -1,8 +1,8 @@
 ## SPRINT 1 :
- a) SUB SYSTEM NAME :
+## A) SUB SYSTEM NAME :
   Time Display Unit.
  
-## b) FABRICATION PLAN:
+## B) FABRICATION PLAN:
 | Part | Off the shelf part/ Custom made part | Type of material  | Fabrication process needed |  Approximate time needed| 
 |------|--------|--------|--------|---------|
 | 1. | L-shaped motor Holder | Acrylic sheet | L-clamp placement or use gluegun| 20 minutes |
@@ -11,7 +11,7 @@
 |4. | hour needle | steel | cutting | 20 minutes |
 |5. | minutes needle | steel | cutting | 20 minutes |
 
-## Interaction aspect details : 
+## C) Interaction aspect details : 
 |Subsystem number 1 ( Time display unit)  |  subsystem no 2(sound generating unit) |
 |------|--------|
 |Energy Interaction | 0 |
@@ -23,12 +23,12 @@ Reasons:
 Data interaction : because the minutes needle completes its 360 degree rotation the IR sensor detects it and then the sound generating process takes place.
 Spatial interaction : 
 
-## PROGRAM for the Subsystem 1 individually:
+## D) PROGRAM for the Subsystem 1 individually:
 ![hour](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(19).png)
 
 ![minute](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(21).png)
 
-## Subsystem 1 Image:
+## E)  BUILT Subsystem 1 Image:
 ![subsys1](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(17).png)
 
 ## SPRINT 2 :
