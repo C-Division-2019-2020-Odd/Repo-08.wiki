@@ -32,6 +32,7 @@ Spatial interaction :
 ![subsys1](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(17).png)
  
 ## SPRINT 1 TESTING PHASE:
+## FUNCTIONALITY TESTING REPORT :
 |SI.NO|Planned inputs for the function| Test procedure| Expected output| Actual output| PASS/FAIL|
 |----|----|----|----|----|-----|
 |1.|  Minute needle rotation| checking the minute hand rotation with real time reference | real time and the prototype needle are at same position | the prototype needle and real time clock are at same position after a while | PASS |
@@ -49,3 +50,8 @@ Spatial interaction :
 | Part | Off the shelf part/ Custom made part | Type of material  | Fabrication process needed |  Approximate time needed|
 |------|--------|--------|--------|---------|
 | 1. |piezo buzzer | --- | -----| 5 minutes |
+
+## PROGRAM for subsystem 2:
+
+## Built subsystem 2 Image:
+![subsys2](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(16).png)
