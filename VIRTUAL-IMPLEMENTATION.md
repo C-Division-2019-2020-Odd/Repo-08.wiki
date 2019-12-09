@@ -7,6 +7,15 @@
 ## FINAL 3D MODEL 
 ![Final Model](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/FINALWITHPIEZO.jpg)
 
+## FLOW CHART:
+## For Subsystem number 1:![subsys1flow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/sub1Screenshot.png)
+
+## For Subsystem number 2:
+![subsys2flow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subsys2screenshot.png)
+
+## Final Combined Flow Chart:
+![finalflowchart](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subfinalscreenshot.png) 
+
 ## Bill Of Materials :  
 |SI | Part name | Material of the part | Description | Quantity | Fabrication process |
 |----|---------|---------|------------|-------|--------|
