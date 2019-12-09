@@ -24,3 +24,7 @@ Data interaction : because the minutes needle completes its 360 degree rotation 
 Spatial interaction : 
 
 Program for the Subsystem 1 individually:
+
+
+## Subsystem 1 Image:
+![subsys1](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(17).png)
