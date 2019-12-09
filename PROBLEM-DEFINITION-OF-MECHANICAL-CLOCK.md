@@ -19,7 +19,7 @@
 |13|Would you like the clock to display date?|no|constraint|
 |14|Would you prefer the clock to have glow in the dark hands?|yes|Function|
 |15|Do you want two hands or three?|Two|Constraint|
-|16|Do you want an indication of completion of every hour?|Yes with the number of rings indicating the hour.|Function|
+|16|Do you want an indication of completion of every hour?|Yes with the sound generation after every hour.|Function|
 
 # 1.1 Identify client's objectives.
 |Sl no.|Objectives|
@@ -65,7 +65,7 @@ Design a mechanical clock as light as possible which should be easily portable. 
 |2.|Indication after completion of an hour|
  
 # **Problem Definition version 1.3**
-Design a mechanical clock as light as possible which should be easily portable. It should also have a cubical design with a decent display. The size of the clock should be of 1.5ft x 1.5ft x 1.5ft. The clock should be designed within two months and within a budget of Rs 3500. Also the clock should contain only two hands.The clock should be visible in the dark hence should have glow in the dark hands. After every hour the clock should indicate the completion of the hour with the number of rings corresponding to the hour.
+Design a mechanical clock as light as possible which should be easily portable. It should also have a cubical design with a decent display. The size of the clock should be of 1.5ft x 1.5ft x 1.5ft. The clock should be designed within two months and within a budget of Rs 3500. Also the clock should contain only two hands.The clock should be visible in the dark hence should have glow in the dark hands. After every hour the clock should indicate the completion of the hour with the generation of sound  
 
 
 
