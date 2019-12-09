@@ -5,4 +5,22 @@
 ## FABRICATION PLAN:
 | Part | Off the shelf part/ Custom made part | Type of material  | Fabrication process needed |  Approximate time needed |
 |------|--------|--------|--------|---------|
-| Stepper motor holder | L-shaped Holder | Acrylic sheet | L-clamp placement or use gluegun| 20 minutes |
+| 1. | L-shaped motor Holder | Acrylic sheet | L-clamp placement or use gluegun| 20 minutes |
+| 2.| Rod as shaft for each motor | Nylon rod | lathe machine | 15 minutes |
+|3.| Magnets | Neo-dynium magnets | --- | 10 minutes | 
+|4. | hour needle | steel | cutting | 20 minutes |
+|5. | minutes needle | steel | cutting | 20 minutes |
+
+## Interaction aspect details : 
+|Subsystem number 1 ( Time display unit)  |  subsystem no 2(sound generating unit) |
+|------|--------|
+|Energy Interaction | 0 |
+|Data Interaction | 1 | 
+|Material Interaction | 0 | 
+|Spatial Interaction | 1 |
+
+Reasons:
+Data interaction : because the minutes needle completes its 360 degree rotation the IR sensor detects it and then the sound generating process takes place.
+Spatial interaction : 
+
+Program for the Subsystem 1 individually:
