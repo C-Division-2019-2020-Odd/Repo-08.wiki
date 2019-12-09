@@ -8,3 +8,5 @@ Overview of the solution :
 *An IR sensor use was implemented since minute hand approaching the number 60 as an obstacle was observed, furthermore the use of an ultrasonic sensor instead was also suitable for this purpose.
 *For sound generation use of a piezo buzzer and 1 kilo ohm resistor seemed as a perfect solution.
 *For time setting purpose, instead of using the nylon rods in hole-conical shape format, neo-dynium magnets were used. 
+
+![final model](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/SCREEN.jpg)
