@@ -1,9 +1,9 @@
 ## SPRINT 1 :
- SUB SYSTEM NAME :
+ a) SUB SYSTEM NAME :
   Time Display Unit.
  
-## FABRICATION PLAN:
-| Part | Off the shelf part/ Custom made part | Type of material  | Fabrication process needed |  Approximate time needed |
+## b) FABRICATION PLAN:
+| Part | Off the shelf part/ Custom made part | Type of material  | Fabrication process needed |  Approximate time needed| 
 |------|--------|--------|--------|---------|
 | 1. | L-shaped motor Holder | Acrylic sheet | L-clamp placement or use gluegun| 20 minutes |
 | 2.| Rod as shaft for each motor | Nylon rod | lathe machine | 15 minutes |
@@ -30,3 +30,12 @@ Spatial interaction :
 
 ## Subsystem 1 Image:
 ![subsys1](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(17).png)
+
+## SPRINT 2 :
+ SUB SYSTEM NAME :
+ Sound generating Unit.
+## FABRICATION PLAN:
+| Part | Off the shelf part/ Custom made part | Type of material  | Fabrication process needed |  Approximate time needed|
+|------|--------|--------|--------|---------|
+| 1. |piezo buzzer | --- | -----| 5 minutes |
+| 2.| Rod as shaft for each motor | Nylon rod | lathe machine | 15 minutes |
