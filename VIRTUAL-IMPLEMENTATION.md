@@ -18,6 +18,10 @@
 ![finalflowchart](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subfinalscreenshot.png) 
 
 ## FLOW CHARTS:
+## Flow chart for subsystem number 1:
+![flow1sc](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/flow1Screenshot%20(10).png)
+
+
 ## Flow Chart for subsystem number 2:
 ![flow2chart](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/flow2shot%20(8).png)
 
