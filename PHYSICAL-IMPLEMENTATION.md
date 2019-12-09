@@ -36,7 +36,7 @@ Spatial interaction :
 |----|----|----|----|----|-----|
 |1.|  Minute needle rotation| checking the minute hand rotation with real time reference | real time and the prototype needle are at same position | the prototype needle and real time clock are at same position after a while | PASS |
 |2.| IR sensor detection | check whether the IR sensor detects minute hand every hour | the IR sensor is expected to identify minute needle as an obstacle and thus function | the IR sensor detects the minutes needle after every hour | PASS|
-|3 | Hour needle rotation |  
+|3. | Hour needle rotation |  check whether hour needle rotates by 30 degree| the hour needle is expected to rotate by 30 degree after the IR sensor detects minutes needle after every hour| After the IR sensor detects the minutes needle as an obstacle the hour needle does step by 30 degree | PASS |
 
 
 
