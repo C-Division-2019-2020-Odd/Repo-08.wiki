@@ -2,6 +2,8 @@
 [subsystem 1](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subsystem1.jpg)
 
 
+[sub](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subsystem1.png)
+
 
 ## Bill Of Materials :  
 |SI | Part name | Material of the part | Description | Quantity | Fabrication process |
