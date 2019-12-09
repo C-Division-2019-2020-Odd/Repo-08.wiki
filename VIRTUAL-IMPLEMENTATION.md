@@ -49,3 +49,9 @@
 |15|wall adapter| ---| ----|----|
 |16|usb cable A to B | --- |-- | --- |
 |17| Jumper wire pack | --- | -- | --- |
+
+## MOTOR SIZING:
+ Number of motors used in our mechanical clock are mentioned below:
+| SI.no|  Number of Motors used | Placement of motors |  Selected Motor type|
+|1. |  1  | Hour needle rotation (Behind hour dial)  | Unipolar stepper motor  |
+|2. |  1  | Minute needle rotation ( Behind Minute dial) | Unipolar stepper motor |
