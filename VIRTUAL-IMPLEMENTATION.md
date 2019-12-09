@@ -7,14 +7,14 @@
 ## FINAL 3D MODEL 
 ![Final Model](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/FINALWITHPIEZO.jpg)
 
-## FLOW CHART:
+## CIRCUIT:
 ## For Subsystem number 1: (Two unipolar Stepper motor with IR sensor)
 ![subsys1flow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/sub1Screenshot.png)
 
 ## For Subsystem number 2: ( A Piezo Buzzer)
 ![subsys2flow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subsys2screenshot.png)
 
-## Final Combined Flow Chart For the Prototype:
+## Final Combined Circuit For the Prototype:
 ![finalflowchart](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subfinalscreenshot.png) 
 
 ## FLOW CHARTS:
@@ -25,7 +25,8 @@
 ## Flow Chart for subsystem number 2:
 ![flow2chart](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/flow2shot%20(8).png)
 
-## Final Flow chart:![finalflow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/finalScreenshot%20(13).png)
+## Final Flow chart:
+![finalflow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/finalScreenshot%20(13).png)
 
 
 ## Bill Of Materials :  
