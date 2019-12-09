@@ -55,5 +55,42 @@
 
 | SI.no|  Number of Motors used | Placement of motors |  Selected Motor type|
 |---|----|----|----|
-|1. |  1  | Hour needle rotation (Behind hour dial)  | Unipolar stepper motor  |
-|2. |  1  | Minute needle rotation ( Behind Minute dial) | Unipolar stepper motor |
+|1. |  1  | Hour needle rotation (Behind hour dial)  | Uni-polar stepper motor  |
+|2. |  1  | Minute needle rotation ( Behind Minute dial) | Uni-polar stepper motor |
+
+| SI.no|  Motors used |  motor rated voltage | Insulated power|
+|---|----|----|----|
+| 1.| Stepper motor | 5 V | 600 VAC |
+
+## JUSTIFICATION :
+  Mass of the each 6 cm nylon rod (9 mm)  = 0.044 kg
+  for each motor there are two nylon rods so : (0.044*2) = 0.088 kg
+  Mass 0f each magnet is 0.03 kg
+  Mass of two magnets = 0.06 kg
+  Mass of Hour needle :6 gram : 0.006 kg
+  Mass of Minutes needle :15 gram : 0.015 kg
+So, Torque = total mass(kg)*Radius of nylon rod(mm)
+
+## MOTOR 1: ( Minute needle connection)
+=  Mass of two nylon rods + mass of two magnets + Mass of the respective needle
+= 0.088 kg + 0.06 kg + 0.015 kg
+= 0.163 kg
+
+Total force = total mass*friction(static friction between nylon and stepper shaft made of steel)
+              =0.163(0.4)
+              =0.0652 N
+Load Torque = Total force*radius of nylon rod 
+              = 0.0652*0.9 cm 
+              =0.0586 kg-cm
+
+## MOTOR 2: ( Hour needle connection)
+= Mass of two nylon rods + mass of two magnets + Mass of the respective needle
+  0.088 kg + 0.06 kg + 0.006 kg
+=0.154 kg
+
+Total force = total mass*friction(static friction between nylon and stepper shaft made of steel)
+            = 0.154(0.4)
+            = 0.061 N
+Load Torque = Total force*radius of nylon rod 
+            = 0.061*0.9cm
+            =0.055 kg-cm
