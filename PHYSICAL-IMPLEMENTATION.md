@@ -34,7 +34,8 @@ Spatial interaction :
 ## SPRINT 1 TESTING PHASE:
 |SI.NO|Planned inputs for the function| Test procedure| Expected output| Actual output| PASS/FAIL|
 |----|----|----|----|----|-----|
-|1.|  Minute needle rotates accurately with real time| checking the minute hand rotation with real time reference | real time and the prototype needle are at same position | PASS |
+|1.|  Minute needle rotation| checking the minute hand rotation with real time reference | real time and the prototype needle are at same position | the prototype needle and real time clock are at same position after a while | PASS |
+|2.| IR sensor detection | The 
 
 
 
