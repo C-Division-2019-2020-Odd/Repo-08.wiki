@@ -35,7 +35,8 @@ Spatial interaction :
 |SI.NO|Planned inputs for the function| Test procedure| Expected output| Actual output| PASS/FAIL|
 |----|----|----|----|----|-----|
 |1.|  Minute needle rotation| checking the minute hand rotation with real time reference | real time and the prototype needle are at same position | the prototype needle and real time clock are at same position after a while | PASS |
-|2.| IR sensor detection | The 
+|2.| IR sensor detection | check whether the IR sensor detects minute hand every hour | the IR sensor is expected to identify minute needle as an obstacle and thus function | the IR sensor detects the minutes needle after every hour | PASS|
+|3 | Hour needle rotation |  
 
 
 
