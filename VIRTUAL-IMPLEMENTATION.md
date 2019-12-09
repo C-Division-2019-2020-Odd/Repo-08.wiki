@@ -1,6 +1,11 @@
 ## SUBSYSTEM 1
 ![subsystem 1](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subsystem1.png)
 
+## SUBSYSTEM 2
+![subsystem 2](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/PIEZO.jpg)
+
+## FINAL 3D MODEL 
+![Final Model](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/FINALWITHPIEZO.jpg)
 
 ## Bill Of Materials :  
 |SI | Part name | Material of the part | Description | Quantity | Fabrication process |
