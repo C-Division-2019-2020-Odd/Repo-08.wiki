@@ -52,6 +52,8 @@ Spatial interaction :
 | 1. |piezo buzzer | --- | -----| 5 minutes |
 
 ## PROGRAM for subsystem 2:
+![subsys2](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(24).png)
+
 
 ## Built subsystem 2 Image:
 ![subsys2](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(16).png)
