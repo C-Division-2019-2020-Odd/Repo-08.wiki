@@ -1,19 +1,20 @@
-## SUBSYSTEM 1
+## SUBSYSTEM 1 : (For Time Display)
 ![subsystem 1](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subsystem1.png)
 
-## SUBSYSTEM 2
+## SUBSYSTEM 2 : (For Sound Generation)
 ![subsystem 2](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/PIEZO.jpg)
 
 ## FINAL 3D MODEL 
 ![Final Model](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/FINALWITHPIEZO.jpg)
 
 ## FLOW CHART:
-## For Subsystem number 1:![subsys1flow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/sub1Screenshot.png)
+## For Subsystem number 1: (Two unipolar Stepper motor with IR sensor)
+![subsys1flow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/sub1Screenshot.png)
 
-## For Subsystem number 2:
+## For Subsystem number 2: ( A Piezo Buzzer)
 ![subsys2flow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subsys2screenshot.png)
 
-## Final Combined Flow Chart:
+## Final Combined Flow Chart For the Prototype:
 ![finalflowchart](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/subfinalscreenshot.png) 
 
 ## Bill Of Materials :  
