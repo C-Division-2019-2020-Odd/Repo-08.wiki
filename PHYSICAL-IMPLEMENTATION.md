@@ -57,3 +57,9 @@ Spatial interaction :
 
 ## Built subsystem 2 Image:
 ![subsys2](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(16).png)
+
+## SUBSYSTEM 2 TESTING PHASE 
+## FUNCTIONALITY TESTING REPORT :
+|SI.NO|Planned inputs for the function| Test procedure| Expected output| Actual output| PASS/FAIL|
+|----|----|----|----|----|-----|
+|1.| give an input pin for piezo buzzer, delay| check whether the sound/beep is generated | a sound is expected to be generated after certain given delay | A beep/sound is heard after the given delay accordingly | PASS | 
