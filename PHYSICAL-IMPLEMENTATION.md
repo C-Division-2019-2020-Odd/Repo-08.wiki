@@ -23,7 +23,7 @@ Reasons:
 Data interaction : because the minutes needle completes its 360 degree rotation the IR sensor detects it and then the sound generating process takes place.
 Spatial interaction : 
 
-Program for the Subsystem 1 individually:
+## PROGRAM for the Subsystem 1 individually:
 ![hour](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(19).png)
 
 ![minute](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(21).png)
