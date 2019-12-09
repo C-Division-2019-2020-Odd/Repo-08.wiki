@@ -25,6 +25,8 @@
 ## Flow Chart for subsystem number 2:
 ![flow2chart](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/flow2shot%20(8).png)
 
+## Final Flow chart:![finalflow](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/finalScreenshot%20(13).png)
+
 
 ## Bill Of Materials :  
 |SI | Part name | Material of the part | Description | Quantity | Fabrication process |
