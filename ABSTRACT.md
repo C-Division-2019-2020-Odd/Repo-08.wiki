@@ -9,4 +9,5 @@ Overview of the solution :
 *For sound generation use of a piezo buzzer and 1 kilo ohm resistor seemed as a perfect solution.
 *For time setting purpose, instead of using the nylon rods in hole-conical shape format, neo-dynium magnets were used. 
 
+## The Final Prototype :
 ![final model](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/SCREEN.jpg)
