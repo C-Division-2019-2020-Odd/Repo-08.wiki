@@ -48,7 +48,13 @@
 |14| tweeter |  -- | -- |  --  |
 |15|wall adapter| ---| ----|----|
 |16|usb cable A to B | --- |-- | --- |
-|17| Jumper wire pack | --- | -- | --- |
+|18| shaft | nylon rod |9 mm (6 cm) | 4 | Cutting | 
+|19| L clamp | steel  | 1 inch | 12 | --- | 
+|20|  nut | ---  | M3 : 4MM | 12 + 32 | --- |
+|21| bolt |---| M3 : 15 MM | 12 + 36 | --- |
+|22| sheet metal | --- | 10*10 cm | 1 | cutting |
+|23| foam sheet( 8 mm)  | --- | 25*25 cm   | 2 | cutting |
+|24| foam sheet( 8 mm)  | --- | 20*25 cm   | 2 | cutting |
 
 ## MOTOR SIZING:
  Number of motors used in our mechanical clock are mentioned below:
