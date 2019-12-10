@@ -21,7 +21,8 @@
 
 Reasons:
 Data interaction : because the minutes needle completes its 360 degree rotation the IR sensor detects it and then the sound generating process takes place.
-Spatial interaction : 
+Spatial interaction : because the buzzer makes sound as soon as the minutes needle finishes its 360 degree rotation.
+ 
 
 ## D) PROGRAM for the Subsystem 1 individually:
 ![hour](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(19).png)
