@@ -65,7 +65,7 @@ Spatial interaction :
 |1.| give an input pin for piezo buzzer, delay| check whether the sound/beep is generated | a sound is expected to be generated after certain given delay | A beep/sound is heard after the given delay accordingly | PASS | 
 
 ## INTEGRATION TEST :
-   The subsystem 1 and subsystem 2 of the clock work perfectly after integration of the programs. None of the subsystem creates a problem either.
+   The subsystem 1 and subsystem 2 of the clock work perfectly after integration of the programs. None of the subsystem creates a problem either. Time is also displayed properly as compared to real time as well.
 
 ## PERFORMANCE TEST : 
  Model has passed the performance test ( for about 1.5 hours in first test and 2 hours in the next)  and is capable of running easily for hours without external interference.
