@@ -77,11 +77,11 @@ So, Torque = total mass(kg)*Radius of nylon rod(mm)
    = 0.163 kg
 
    Total force = total mass*friction(static friction between nylon and stepper shaft made of steel)
-              =0.163(0.4)
-              =0.0652 N
+                =0.163(0.4)
+                =0.0652 N
   Load Torque = Total force*radius of nylon rod 
-              = 0.0652*0.9 cm 
-              =0.0586 kg-cm
+                 = 0.0652*0.9 cm 
+                  =0.0586 kg-cm
 
 ## MOTOR 2: ( Hour needle connection)
   = Mass of two nylon rods + mass of two magnets + Mass of the respective needle
