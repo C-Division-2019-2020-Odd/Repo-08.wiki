@@ -1,4 +1,4 @@
-## A Brief about this page :
+## A Brief about this project :
 Our need statement is a MECHANICAL CLOCK. the clock is of a Vintage stylized category. It consists of an analog display.
 the clock is a table mounted one, it is portable , and is cuboidal in shape.The clock is also made as light as possible. The clock has a very simple design aesthetic as it does not consist of the second's needle, it only has an hour needle and an minute needle. two stepper motors have been used to display the time i.e Hours and minutes accordinly .  After the 360 degree rotation of the minutes needle,  an IR sensor detects the minute needle as an obstacle and hence the hour needle steps by 30 degree. the clock is also connected to a Piezo buzzer which is used to generate sound after every hour. furthermore Time setting is convenient because of strong mini magnets which are placed in between the shaft as an attachment. 
 
