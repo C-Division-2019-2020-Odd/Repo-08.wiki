@@ -74,3 +74,6 @@ Reasons:
 
 ## FINAL PROTOTYPE PROGRAM :
 ![final program](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/Screenshot%20(25).png)
+
+# Prototype Image
+![final](https://github.com/C-Division-2019-2020-Odd/Repo-08/blob/master/SCREEN.jpg)
